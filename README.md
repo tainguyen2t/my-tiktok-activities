@@ -1,6 +1,6 @@
-# My TikTok Activities 📱📉  
+# My TikTok Activities
 
-This is me doing a **statistical therapy session** on my one-year TikTok usage — aka putting numbers on my doomscrolling so it looks like research instead of a cry for help.   
+This is me doing a **statistical therapy session** on my one-year TikTok usage — a.k.a. putting numbers on my doomscrolling so it looks like research instead of a cry for help.   
 From endless `For You Page spirals` to ghosted `chat threads`, impulsive `add-to-cart-but-never-buy moments`, and a tragic decline in social interactions… yeah, this dataset hits harder than any TikTok trend.  
 
 <img src="outputs/images/IV.5.1.-WATCHED-CLIPs-over-time.png" width="800">
@@ -13,7 +13,7 @@ From endless `For You Page spirals` to ghosted `chat threads`, impulsive `add-to
     |--------------------|------------------------------------------------------------------|-------|  
     | Self-conducted     | Building DataFrames, cleaning cursed JSON, wrangling datetime, charting addiction curves | 80%   |  
     | AI-assisted        | Parsing JSON without losing brain cells, suggesting memes, saving me from regex purgatory | 15%   |  
-    | Random Googling    | “how to parse TikTok data without crying in pandas”              | 5%    |  
+    | Random Googling    | *“how to parse TikTok data without crying in pandas”*              | 5%    |  
     > ***Behind the scenes**: TikTok JSON is like a toxic relationship. Way too nested, zero consistency, and somehow I keep coming back.*  
 
 ## Project objectives  
